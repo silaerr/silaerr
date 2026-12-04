@@ -27,13 +27,17 @@ Here, you can find my academic projects, personal applications, and ongoing work
 
 ---
 
+
 ## 🚀 My Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| Library Management System | Library and book management application | Angular, TypeScript |
-| Task Management System | Task tracking and management application | Angular, PrimeNG |
-| [Animafe](https://github.com/silaerr/GoogleOUA-Bootcamp-Grup110) | Animal-themed coffee shop game developed as a team during Google OUA Bootcamp | Unity, C# || ATM Simulator | Interactive ATM simulation | HTML, CSS, JavaScript |
+| [Library Management System](https://github.com/silaerr/library-management-system) | Full-stack library management application | Angular, ASP.NET Core, SQL Server |
+| [Task Management System](https://github.com/silaerr/task-management-system) | Full-stack task management application | Angular, ASP.NET Core, SQL Server |
+| [Animafe](https://github.com/silaerr/GoogleOUA-Bootcamp-Grup110) | Team-based game development project for Google OUA Bootcamp | Unity, C# |
+| [ATM Frontend](https://github.com/silaerr/atm-frontend) | ATM interface integrated with an external REST API | HTML, CSS, JavaScript |
+| [React Calculator](https://github.com/silaerr/react-calculator) | Calculator application | React, TypeScript, CSS |
+
 
 ---
 
