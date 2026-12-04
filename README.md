@@ -19,11 +19,32 @@ Here, you can find my academic projects, personal applications, and ongoing work
 
 ---
 
-## 🛠️ Languages & Technologies
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,js,ts,html,css,angular,dotnet,unity,git,github,vscode,visualstudio&perline=7" />
-</p>
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Languages](https://skillicons.dev/icons?i=cpp,cs,js,ts)
+
+### Frontend Development
+![Frontend](https://skillicons.dev/icons?i=html,css,angular,react)
+
+### Backend Development
+![Backend](https://skillicons.dev/icons?i=dotnet)
+
+### Database
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### Game Development
+![Game Development](https://skillicons.dev/icons?i=unity)
+
+### Version Control
+![Version Control](https://skillicons.dev/icons?i=git,github)
+
+### Development Tools
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio)
+
+---
+
 
 ---
 
