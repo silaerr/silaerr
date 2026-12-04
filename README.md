@@ -33,8 +33,7 @@ Here, you can find my academic projects, personal applications, and ongoing work
 |---|---|---|
 | Library Management System | Library and book management application | Angular, TypeScript |
 | Task Management System | Task tracking and management application | Angular, PrimeNG |
-| Animafe | Animal-themed coffee shop game | Unity, C# |
-| ATM Simulator | Interactive ATM simulation | HTML, CSS, JavaScript |
+| [Animafe](https://github.com/silaerr/GoogleOUA-Bootcamp-Grup110) | Animal-themed coffee shop game developed as a team during Google OUA Bootcamp | Unity, C# || ATM Simulator | Interactive ATM simulation | HTML, CSS, JavaScript |
 
 ---
 
